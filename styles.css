@@ -50,6 +50,34 @@ main {
 	padding: 0 2rem;
 }
 
+#galerie {
+    padding: 2rem;
+    text-align: center;
+}
+
+#galerie h2 {
+    margin-bottom: 1.5rem;
+}
+
+#galerie .galerie-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+#galerie .galerie-grid img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    object-fit: cover;
+
+	@media (max-width: 600px) {
+		#galerie .galerie-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+}
 section {
 	background: white;
 	margin: 1rem 0;
